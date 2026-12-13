@@ -16,7 +16,9 @@ const TAB_PH={'tab-sim':'1-mo-phong','tab-tkqd':'2-quay-dau','tab-ops':'3-dung-d
    chạy. Việc chia sẻ địa chỉ nền cho cả nhóm đã có bảng 8_THAM_SO_GIS của tệp Excel dữ liệu chung. */
 const BO_QUA=['line','tw_sel','fxlsx','h_file','d_line','gaA','gaB','e_line','g_t','g_mode','g_hw','g_spd','g_dir','g_tq','g_sp','g_nen_url','g_nhan',
   /* 4.1.0 phân hệ 7: lựa chọn xem (tuyến, lớp bản đồ, cách vẽ vòng ga) — không phải thông số */
-  'nv_ct_line','nv_ct_mode','nv_ct_l_ward','nv_ct_l_walk','nv_ct_l_bike','nv_ct_l_moto','nv_ct_l_line','nv_dm_line'];
+  'nv_ct_line','nv_ct_mode','nv_ct_l_ward','nv_ct_l_walk','nv_ct_l_bike','nv_ct_l_moto','nv_ct_l_line','nv_dm_line',
+  /* 5.7.0 phân hệ 8: nguồn giãn cách / số toa (lựa chọn xem, phụ thuộc phân hệ 7 đã nạp) */
+  'dt_nguon'];
 /* thứ tự áp các ô điều khiển của phân hệ 5 (ô sau phụ thuộc ô trước) */
 const THU_TU_GAU=['gu_pow','gu_volt','gu_tbauto','gu_tb','gu_mode','gu_qs'];
 /* 3.38.0: ô bị khoá (disabled) nhưng vẫn là thông số — giá trị tự nhập của phân hệ 1b giữ lại khi bỏ dấu «Tự nhập»;
@@ -40,6 +42,7 @@ function oDieuKhien(){
     if(BO_QUA.indexOf(e.id)>=0||e.type==='file'||e.type==='button'||e.readOnly||e.disabled&&KHOA_VAN_THU.indexOf(e.id)<0) return;
     if(e.dataset&&e.dataset.k) return;                /* ô tham số GAU.P — xử lý riêng */
     if(e.closest('#stlist')) return;                  /* danh sách ga dừng: phụ thuộc tuyến */
+    if(e.closest('#tab-ncvt')) return;                /* 5.7.0: phân hệ 7 (bản 7.2.0) tự quản tham số mô hình, ô sinh động theo trang */
     const tp=e.closest('.tabpage'); const ph=tp&&TAB_PH[tp.id]; if(!ph) return;
     out.push({e,ph});
   });

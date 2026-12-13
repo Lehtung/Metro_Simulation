@@ -31,7 +31,7 @@
 #tab-ncvt .nv-wrap{display:grid;grid-template-columns:1fr 440px;gap:12px;align-items:start}
 @media(max-width:1100px){#tab-ncvt .nv-wrap{grid-template-columns:1fr}}
 #tab-ncvt .nv-mapbox{position:relative}
-#nv_ct_map{height:calc(100vh - 200px);min-height:560px;border:1px solid #cbd5e1;border-radius:10px}
+#nv_ct_map{height:calc(100vh - 200px - var(--pa-h,0px));min-height:560px;border:1px solid #cbd5e1;border-radius:10px}
 #tab-ncvt .nv-ctl{position:absolute;left:10px;bottom:10px;right:10px;z-index:500;background:rgba(255,255,255,.93);border:1px solid #cbd5e1;border-radius:8px;padding:6px 10px;font-size:12px}
 #tab-ncvt .nv-legend{display:flex;gap:18px;flex-wrap:wrap;font-size:11px;color:#334155;margin-top:4px;line-height:1.5}
 #tab-ncvt .nv-side{display:flex;flex-direction:column;gap:10px}
@@ -50,3 +50,26 @@
 #tab-ncvt .nv-rec li{margin:2px 0}
 #tab-ncvt .nv-btns{display:flex;gap:8px;margin:8px 0;flex-wrap:wrap}
 #tab-ncvt .nv-btns .btn{width:auto;margin-top:0}
+#tab-ncvt table.nv-mt{margin:4px 0 12px}
+#tab-ncvt table.nv-mt th small,#tab-ncvt table.nv-mt td small{font-weight:400}
+#tab-ncvt table.nv-mt td small{color:#64748b}
+#tab-ncvt .nv-2c{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;margin:6px 0 12px}
+@media(max-width:1100px){#tab-ncvt .nv-2c{grid-template-columns:1fr}}
+#tab-ncvt .nv-ghi{background:#f8fafc;border:1px solid #e2e8f0;border-left:3px solid #1d5289;border-radius:6px;padding:8px 12px;margin:6px 0 12px;font-size:12px;line-height:1.6;color:#1e293b}
+#tab-ncvt .nv-ok{color:#0f7b45;font-weight:700}
+#tab-ncvt .nv-par input,#tab-ncvt .nv-par select{font:inherit;font-weight:400;padding:4px 6px;border:1px solid #cbd5e1;border-radius:5px}
+#tab-ncvt .kpi{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+#tab-ncvt .nv-scroll tr[data-ma]{cursor:pointer}
+#tab-ncvt h3{font-size:14px;color:#1f4e79;margin:14px 0 6px}
+#tab-ncvt table.nv-td{table-layout:fixed;width:100%}
+#tab-ncvt table.nv-td td{white-space:normal;word-break:break-word;vertical-align:top}
+#tab-ncvt .warn{background:#fff7e6;border-left:3px solid #c77700;padding:6px 10px;font-size:12px}
+/* 5.7.0: bản đồ vùng thu hút toàn màn hình — Fullscreen API trên khung .nv-mapbox; lớp nv-toan là cách dự phòng phủ kín cửa sổ */
+#tab-ncvt .nv-mapbox:fullscreen{background:#fff;width:100vw;height:100vh}
+#tab-ncvt .nv-mapbox:fullscreen #nv_ct_map{height:100vh;min-height:0;border:0;border-radius:0}
+#tab-ncvt .nv-mapbox.nv-toan{position:fixed;inset:0;z-index:3000;background:#fff}
+#tab-ncvt .nv-mapbox.nv-toan #nv_ct_map{height:100vh;min-height:0;border:0;border-radius:0}
+body.nv-toan-mo{overflow:hidden}
+#tab-ncvt .nv-tmh a{display:flex;align-items:center;justify-content:center;width:34px;height:34px;color:#1f2937;background:#fff;cursor:pointer}
+#tab-ncvt .nv-tmh a:hover{background:#f1f5f9}
+#tab-ncvt .nv-gioi-thieu{margin:6px 14px;padding:6px 10px;border-left:3px solid #0f7b45;background:#ecfdf5}

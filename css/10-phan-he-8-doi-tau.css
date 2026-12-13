@@ -45,3 +45,5 @@
 #tab-gis .gnhan.dung{background:#fff7e6;color:#8a4b00}
 #tab-gis .gnhan.qd{background:#f3e8ff;color:#5b21b6}
 #tab-gis .g-nhan-o{display:inline-flex;align-items:center;gap:4px;margin-left:6px;font-size:12px;white-space:nowrap}
+/* 5.7.0: ô chọn nguồn giãn cách cao điểm và số toa (phương án vận tải phân hệ 7) trải hai cột */
+#tab-dtau .dt-par .dt-rong{grid-column:1/-1;width:100%;font:inherit;font-size:12.5px;padding:4px 6px;border:1px solid #cbd5e1;border-radius:5px}
