@@ -348,6 +348,12 @@ html:not([data-nen="sang"]) #app .ss-bc em{color:#d3dae7}
 html:not([data-nen="sang"]) #app .ss-gc{color:#a6aeba}
 html:not([data-nen="sang"]) #app .ss-sel button{background:#1b2129}
 html:not([data-nen="sang"]) #app #ss_map{border:1px solid #3e454f}
+/* — từ css/17-nap-ban-ve-dxf.css — */
+html:not([data-nen="sang"]) #app #dx_kq .dx-bang th,html:not([data-nen="sang"]) #app #dx_kq .dx-bang td{border-bottom:1px solid #51565c}
+html:not([data-nen="sang"]) #app #dx_kq .dx-bang th{background:#12181f}
+html:not([data-nen="sang"]) #app #dx_kq .dx-gc{color:#b3bcc8}
+html:not([data-nen="sang"]) #app #dx_kq .dx-lech{color:#f39058}
+html:not([data-nen="sang"]) #app #dx_kq .dx-loi{color:#f99387}
 /* — màu viết thẳng trong mã js/*.js (thuộc tính SVG, style nội tuyến) — */
 html:not([data-nen="sang"]) #app svg [fill="#0b0b0b" i]:not(#gu_rs):not(#gu_rs *):not(#gu_svg):not(#gu_svg *):not(#qd_ve):not(#qd_ve *):not(#qd_ghive):not(#qd_ghive *):not(#qd_bd):not(#qd_bd *):not(#qd_gantt):not(#qd_gantt *){fill:#e1e1e1}
 html:not([data-nen="sang"]) #app svg [fill="#0f172a" i]:not(#gu_rs):not(#gu_rs *):not(#gu_svg):not(#gu_svg *):not(#qd_ve):not(#qd_ve *):not(#qd_ghive):not(#qd_ghive *):not(#qd_bd):not(#qd_bd *):not(#qd_gantt):not(#qd_gantt *){fill:#d3dae7}

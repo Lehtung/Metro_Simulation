@@ -14,7 +14,7 @@ const TAB_PH={'tab-sim':'1-mo-phong','tab-tkqd':'2-quay-dau','tab-ops':'3-dung-d
    khi bấm nút «Áp dụng» (dựng lại danh mục nền), còn THONG_SO.ap chỉ gán giá trị rồi phát sự kiện
    change — gán vào đây sẽ hiện địa chỉ trong ô mà nền không đổi, tức là sai lệch giữa cái thấy và cái
    chạy. Việc chia sẻ địa chỉ nền cho cả nhóm đã có bảng 8_THAM_SO_GIS của tệp Excel dữ liệu chung. */
-const BO_QUA=['line','tw_sel','fxlsx','h_file','d_line','gaA','gaB','e_line','g_t','g_mode','g_hw','g_spd','g_dir','g_tq','g_sp','g_nen_url','g_nhan',
+const BO_QUA=['line','tw_sel','fxlsx','h_file','d_line','gaA','gaB','e_line','g_t','g_mode','g_toiuu','g_hw','g_spd','g_dir','g_tq','g_sp','g_nen_url','g_nhan',
   /* 4.1.0 phân hệ 7: lựa chọn xem (tuyến, lớp bản đồ, cách vẽ vòng ga) — không phải thông số */
   'nv_ct_line','nv_ct_mode','nv_ct_l_ward','nv_ct_l_walk','nv_ct_l_bike','nv_ct_l_moto','nv_ct_l_line','nv_dm_line',
   /* 5.7.0 phân hệ 8: nguồn giãn cách / số toa (lựa chọn xem, phụ thuộc phân hệ 7 đã nạp) */
